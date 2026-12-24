@@ -53,6 +53,6 @@
 - 👯 **Tôi muốn hợp tác về:** Computer Vision, RAG AI Agents & Full-stack Web (`Python 3.12`, `Uvicorn`, `Render`)
 - 👨‍💻 **Tất cả dự án của tôi đều có tại:** [GitHub Repositories](https://github.com/lamduykhang0917-alt?tab=repositories)
 - 💬 **Hãy hỏi tôi về:** Python, FastAPI/Uvicorn, Computer Vision, RAG, OCR
-- 📫 **Liên hệ với tôi:** `your-email@gmail.com`
+- 📫 **Liên hệ với tôi:** `lamduykhang0917@gmail.com`
 - 📄 **Học vấn:** Khoa học máy tính (KHMT 2024) — Trường Đại học Kỹ thuật - Công nghệ Cần Thơ (CTUT)
 - ⚡ **Thông tin thú vị:** Tôi thích dùng AI để tối ưu giao diện web và nghiên cứu mô hình thời gian thực!
